@@ -41,3 +41,11 @@
   "- TensorFlow"
  ]
 }
+{
+ "cell_type": "markdown",
+ "metadata": {},
+ "source": [
+  "## Arithmetic Expression Examples\n",
+  "Below are some examples of simple arithmetic expressions."
+ ]
+}
