@@ -12,3 +12,16 @@
   "5. Scala"
  ]
 }
+{
+ "cell_type": "markdown",
+ "metadata": {},
+ "source": [
+  "## Data Science Libraries\n",
+  "Some of the commonly used libraries in Data Science are:\n",
+  "- Pandas\n",
+  "- NumPy\n",
+  "- Matplotlib\n",
+  "- Scikit-learn\n",
+  "- TensorFlow"
+ ]
+}
