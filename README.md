@@ -19,7 +19,23 @@
   "## Data Science Libraries\n",
   "Some of the commonly used libraries in Data Science are:\n",
   "- Pandas\n",
+  
   "- NumPy\n",
+  {
+ "cell_type": "markdown",
+ "metadata": {},
+ "source": [
+  "## Data Science Tools\n",
+  "The table below summarizes some popular Data Science tools:\n",
+  "\n",
+  "| Tool        | Category             |\n",
+  "|-------------|----------------------|\n",
+  "| Jupyter     | Notebook Environment |\n",
+  "| RStudio     | IDE                  |\n",
+  "| Apache Spark| Big Data Framework   |"
+ ]
+}
+
   "- Matplotlib\n",
   "- Scikit-learn\n",
   "- TensorFlow"
