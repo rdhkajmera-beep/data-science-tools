@@ -71,3 +71,16 @@
   "hours"
  ]
 }
+{
+ "cell_type": "markdown",
+ "metadata": {},
+ "source": [
+  "## Objectives\n",
+  "The objectives of this notebook are:\n",
+  "- Learn about Data Science languages\n",
+  "- Understand commonly used Data Science libraries\n",
+  "- Explore Data Science tools\n",
+  "- Practice basic arithmetic expressions\n",
+  "- Convert minutes to hours using Python"
+ ]
+}
