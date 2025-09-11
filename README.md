@@ -59,3 +59,15 @@
   "(3 * 4) + 5"
  ]
 }
+{
+ "cell_type": "code",
+ "execution_count": null,
+ "metadata": {},
+ "outputs": [],
+ "source": [
+  "# Convert minutes to hours\n",
+  "minutes = 200\n",
+  "hours = minutes / 60\n",
+  "hours"
+ ]
+}
