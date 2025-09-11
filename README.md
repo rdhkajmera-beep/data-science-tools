@@ -84,3 +84,11 @@
   "- Convert minutes to hours using Python"
  ]
 }
+{
+ "cell_type": "markdown",
+ "metadata": {},
+ "source": [
+  "## Author\n",
+  "Radhika Ajmera"
+ ]
+}
