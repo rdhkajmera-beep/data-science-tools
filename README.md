@@ -49,3 +49,13 @@
   "Below are some examples of simple arithmetic expressions."
  ]
 }
+{
+ "cell_type": "code",
+ "execution_count": null,
+ "metadata": {},
+ "outputs": [],
+ "source": [
+  "# Multiplication and addition example\n",
+  "(3 * 4) + 5"
+ ]
+}
